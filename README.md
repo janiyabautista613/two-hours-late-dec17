@@ -1,8 +1,8 @@
 # Two Hours Late, One Perfect Excuse
 
-![make.fun](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3.svg)
-![rank](https://make.fun/badge/janiyabautista613/two-hours-late-dec17/rank.svg)
-![reward](https://make.fun/badge/janiyabautista613/two-hours-late-dec17/reward.svg)
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
+[![rank](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/janiyabautista613/two-hours-late-dec17/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/leaderboard)
+[![reward](https://make.fun/badge/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3/janiyabautista613/two-hours-late-dec17/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3)
 
 A make.fun bounty entry: a program that writes one short, believable but
 ridiculous text to a boss after waking up two hours late — under 25 words,
